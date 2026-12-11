@@ -1,0 +1,28 @@
+### Listar
+GET http://localhost:8000/clients/
+
+### Criar
+POST http://localhost:8000/clients/
+Content-Type: application/json
+
+{
+    "nome": "Caio",
+    "email": "caio@example.com",
+    "telefone": "61999990000"
+}
+
+### Buscar
+GET http://localhost:8000/clients/3
+
+### Atualizar
+PUT http://localhost:8000/clients/3
+Content-Type: application/json
+
+{
+    "nome": "Caio Atualizado",
+    "email": "caio@example.com",
+    "telefone": "61999990000"
+}
+
+### Excluir
+DELETE http://localhost:8000/clients/3
